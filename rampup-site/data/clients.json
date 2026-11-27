@@ -1036,6 +1036,23 @@
       "drive_folder_id": "0AGu2xxJ83Y7wUk9PVA",
       "website_folder_id": "1uzlP6BZwVFoxLcvBTwQC2Q-KgQcI87YW",
       "brand_assets_folder_id": "17BqFaIbV7pP-4Yp7N2iWJD1Tp4XqND26"
+    },
+    {
+      "name": "Fairmont",
+      "slug": "fairmont",
+      "cuisine": "western",
+      "location": "Bangkok",
+      "description": "",
+      "months": 0,
+      "active": false,
+      "last_updated": "2026-11-27",
+      "cover": "",
+      "page": "fairmont.html",
+      "photos": [],
+      "videos": [],
+      "drive_folder_id": "0ANiLmDGkyVr2Uk9PVA",
+      "website_folder_id": "1s63lzTzTum9vg755XhA2daxBvxZjwkPp",
+      "brand_assets_folder_id": "1eZpxzgpU9DpS3iKWpmzELTs6Fcv6hMzU"
     }
   ]
 }
